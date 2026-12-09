@@ -8,10 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     environment: documentation
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
 
       - name: "Publish Templates"
-        uses: devcontainers/action@v1
+        uses: devcontainers/action@bef2cf2d1a019b00b45e184f83035e01bd1972f3 # v1
         with:
           publish-templates: "true"
           base-path-to-templates: "./src"
